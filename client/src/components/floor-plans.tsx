@@ -107,13 +107,13 @@ export default function FloorPlans() {
           </p>
         </div>
         
-        <div className="grid grid-cols-1 lg:grid-cols-2 xl:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
           {floorPlans.map((plan) => (
-            <div key={plan.id} className="bg-white rounded-2xl shadow-lg overflow-hidden border border-gray-100 hover:shadow-xl transition-shadow duration-300">
+            <div key={plan.id} className="bg-white rounded-2xl shadow-lg overflow-hidden border border-gray-100 hover:shadow-xl transition-shadow duration-300 aspect-square flex flex-col">
               <img 
                 src={plan.image}
                 alt={`${plan.name} apartment interior`}
-                className="w-full h-64 object-cover"
+                className="w-full flex-1 object-cover"
               />
               
               <div className="p-6">
@@ -160,17 +160,18 @@ export default function FloorPlans() {
             </div>
           ))}
           
-          {/* All Units Include Card */}
-          <div className="bg-gradient-to-r from-primary to-blue-600 rounded-2xl text-white p-8 flex flex-col justify-center">
-            <h3 className="text-2xl font-bold mb-6">All Units Include</h3>
-            <ul className="space-y-3">
-              {allUnitsFeatures.map((feature, index) => (
-                <li key={index} className="flex items-center">
-                  <Check className="mr-3 text-blue-200 h-5 w-5" />
-                  {feature}
-                </li>
-              ))}
-            </ul>
+        </div>
+        
+        {/* All Units Include Card */}
+        <div className="mt-12 bg-gradient-to-r from-primary to-blue-600 rounded-2xl text-white p-8 max-w-2xl mx-auto">
+          <h3 className="text-2xl font-bold mb-6 text-center">All Units Include</h3>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+            {allUnitsFeatures.map((feature, index) => (
+              <div key={index} className="flex items-center">
+                <Check className="mr-3 text-blue-200 h-5 w-5 flex-shrink-0" />
+                <span>{feature}</span>
+              </div>
+            ))}
           </div>
         </div>
       </div>
