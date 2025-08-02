@@ -99,7 +99,24 @@ export default function Amenities() {
           })}
         </div>
         
-        
+        <div className="bg-card rounded-2xl shadow-lg p-8">
+          <h3 className="text-2xl font-bold text-center mb-8">Complete Amenity List</h3>
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            {amenityCategories.map((category, index) => (
+              <div key={index}>
+                <h4 className={`font-semibold text-lg mb-4 text-primary`}>{category.title}</h4>
+                <ul className="space-y-2 text-gray-600">
+                  {category.items.map((item, itemIndex) => (
+                    <li key={itemIndex} className="flex items-center">
+                      <i className={`${item.icon} mr-3 ${category.color}`}></i>
+                      {item.text}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
+        </div>
       </div>
     </section>
   );
