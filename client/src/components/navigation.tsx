@@ -1,5 +1,6 @@
-import { Building, Menu } from "lucide-react";
+import { Building, Menu, ChevronDown } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuTrigger } from "@/components/ui/dropdown-menu";
 import { useState } from "react";
 
 export default function Navigation() {
@@ -51,10 +52,21 @@ export default function Navigation() {
             >
               Contact
             </button>
+            <DropdownMenu>
+              <DropdownMenuTrigger className="flex items-center text-gray-700 hover:text-primary transition-colors duration-200">
+                Resident Portal
+                <ChevronDown className="ml-1 h-4 w-4" />
+              </DropdownMenuTrigger>
+              <DropdownMenuContent align="end" className="bg-background border border-border">
+                <DropdownMenuItem className="hover:bg-muted cursor-pointer">
+                  <a href="#" className="w-full">Pay Rent</a>
+                </DropdownMenuItem>
+              </DropdownMenuContent>
+            </DropdownMenu>
             <Button 
               onClick={scheduleTour}
               className="bg-primary text-white px-6 py-2 rounded-lg hover:bg-blue-700 transition-colors duration-200 font-medium"
-            >Apply Now</Button>
+            >Schedule Tour</Button>
           </div>
           
           <button 
@@ -93,6 +105,12 @@ export default function Navigation() {
               >
                 Contact
               </button>
+              <div className="text-left">
+                <div className="text-gray-700 font-medium mb-1">Resident Portal</div>
+                <a href="#" className="text-gray-600 hover:text-primary transition-colors duration-200 text-sm pl-2">
+                  Pay Rent
+                </a>
+              </div>
               <Button 
                 onClick={scheduleTour}
                 className="bg-primary text-white w-full mt-2"
