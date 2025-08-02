@@ -3,27 +3,29 @@
 @tailwind utilities;
 
 :root {
-  --background: hsl(0, 0%, 100%);
-  --foreground: hsl(222, 84%, 4.9%);
-  --muted: hsl(210, 40%, 98%);
-  --muted-foreground: hsl(215, 16%, 46.9%);
-  --popover: hsl(0, 0%, 100%);
-  --popover-foreground: hsl(222, 84%, 4.9%);
+  --background: hsl(45, 20%, 97%);
+  --foreground: hsl(210, 15%, 25%);
+  --muted: hsl(45, 25%, 94%);
+  --muted-foreground: hsl(210, 8%, 45%);
+  --popover: hsl(45, 20%, 97%);
+  --popover-foreground: hsl(210, 15%, 25%);
   --card: hsl(0, 0%, 100%);
-  --card-foreground: hsl(222, 84%, 4.9%);
-  --border: hsl(214, 32%, 91%);
-  --input: hsl(214, 32%, 91%);
-  --primary: hsl(216, 90%, 54%);
-  --primary-foreground: hsl(210, 40%, 98%);
-  --secondary: hsl(220, 14%, 25%);
-  --secondary-foreground: hsl(210, 40%, 98%);
-  --accent: hsl(166, 64%, 49%);
-  --accent-foreground: hsl(210, 40%, 98%);
+  --card-foreground: hsl(210, 15%, 25%);
+  --border: hsl(45, 15%, 88%);
+  --input: hsl(45, 15%, 92%);
+  --primary: hsl(200, 85%, 45%);
+  --primary-foreground: hsl(0, 0%, 100%);
+  --secondary: hsl(25, 12%, 32%);
+  --secondary-foreground: hsl(45, 20%, 97%);
+  --accent: hsl(160, 55%, 52%);
+  --accent-foreground: hsl(0, 0%, 100%);
   --destructive: hsl(0, 84%, 60%);
   --destructive-foreground: hsl(210, 40%, 98%);
-  --ring: hsl(216, 90%, 54%);
+  --ring: hsl(200, 85%, 45%);
   --radius: 0.5rem;
-  --neutral: hsl(210, 20%, 98%);
+  --neutral: hsl(45, 30%, 95%);
+  --warm-gray: hsl(30, 8%, 92%);
+  --soft-blue: hsl(205, 45%, 92%);
 }
 
 .dark {
@@ -66,6 +68,14 @@
 @layer utilities {
   .bg-neutral {
     background-color: var(--neutral);
+  }
+  
+  .bg-warm-gray {
+    background-color: var(--warm-gray);
+  }
+  
+  .bg-soft-blue {
+    background-color: var(--soft-blue);
   }
   
   .text-primary {

@@ -83,24 +83,24 @@ export default function HeroSection() {
         </button>
       </div>
       
-      <div className="bg-white shadow-lg">
+      <div className="bg-card shadow-lg">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
           <div className="grid grid-cols-1 md:grid-cols-4 gap-6">
             <div className="text-center">
               <div className="text-2xl font-bold text-primary">150+</div>
-              <div className="text-gray-600">Luxury Units</div>
+              <div className="text-muted-foreground">Luxury Units</div>
             </div>
             <div className="text-center">
               <div className="text-2xl font-bold text-primary">5</div>
-              <div className="text-gray-600">Floor Plans</div>
+              <div className="text-muted-foreground">Floor Plans</div>
             </div>
             <div className="text-center">
               <div className="text-2xl font-bold text-primary">20+</div>
-              <div className="text-gray-600">Premium Amenities</div>
+              <div className="text-muted-foreground">Premium Amenities</div>
             </div>
             <div className="text-center">
               <div className="text-2xl font-bold text-primary">98%</div>
-              <div className="text-gray-600">Satisfaction Rate</div>
+              <div className="text-muted-foreground">Satisfaction Rate</div>
             </div>
           </div>
         </div>

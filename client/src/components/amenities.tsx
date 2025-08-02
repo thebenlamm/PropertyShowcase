@@ -71,8 +71,8 @@ export default function Amenities() {
     <section id="amenities" className="py-20 bg-neutral">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
-          <h2 className="text-4xl font-bold text-gray-900 mb-4">Premium Amenities</h2>
-          <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+          <h2 className="text-4xl font-bold text-foreground mb-4">Premium Amenities</h2>
+          <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
             Enjoy resort-style living with our extensive collection of premium amenities designed for your comfort and convenience
           </p>
         </div>
@@ -81,7 +81,7 @@ export default function Amenities() {
           {amenityImages.map((amenity, index) => {
             const IconComponent = amenity.icon;
             return (
-              <div key={index} className="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300">
+              <div key={index} className="bg-card rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300">
                 <img 
                   src={amenity.src}
                   alt={amenity.title}
@@ -99,7 +99,7 @@ export default function Amenities() {
           })}
         </div>
         
-        <div className="bg-white rounded-2xl shadow-lg p-8">
+        <div className="bg-card rounded-2xl shadow-lg p-8">
           <h3 className="text-2xl font-bold text-center mb-8">Complete Amenity List</h3>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {amenityCategories.map((category, index) => (

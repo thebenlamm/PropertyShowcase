@@ -98,11 +98,11 @@ export default function FloorPlans() {
   };
 
   return (
-    <section id="units" className="py-20 bg-white">
+    <section id="units" className="py-20 bg-warm-gray">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
-          <h2 className="text-4xl font-bold text-gray-900 mb-4">Floor Plans & Pricing</h2>
-          <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+          <h2 className="text-4xl font-bold text-foreground mb-4">Floor Plans & Pricing</h2>
+          <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
             Choose from our carefully designed floor plans, each offering modern layouts and premium finishes
           </p>
         </div>
