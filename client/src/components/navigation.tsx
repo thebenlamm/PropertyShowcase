@@ -61,6 +61,15 @@ export default function Navigation() {
                 <DropdownMenuItem className="hover:bg-muted cursor-pointer">
                   <a href="#" className="w-full">Pay Rent</a>
                 </DropdownMenuItem>
+                <DropdownMenuItem className="hover:bg-muted cursor-pointer">
+                  <a href="#" className="w-full">Work Request</a>
+                </DropdownMenuItem>
+                <DropdownMenuItem className="hover:bg-muted cursor-pointer">
+                  <a href="#" className="w-full">Feedback and Support</a>
+                </DropdownMenuItem>
+                <DropdownMenuItem className="hover:bg-muted cursor-pointer">
+                  <a href="#" className="w-full">Notice to Vacate</a>
+                </DropdownMenuItem>
               </DropdownMenuContent>
             </DropdownMenu>
             <Button 
@@ -107,9 +116,20 @@ export default function Navigation() {
               </button>
               <div className="text-left">
                 <div className="text-gray-700 font-medium mb-1">Resident Portal</div>
-                <a href="#" className="text-gray-600 hover:text-primary transition-colors duration-200 text-sm pl-2">
-                  Pay Rent
-                </a>
+                <div className="flex flex-col space-y-1 pl-2">
+                  <a href="#" className="text-gray-600 hover:text-primary transition-colors duration-200 text-sm">
+                    Pay Rent
+                  </a>
+                  <a href="#" className="text-gray-600 hover:text-primary transition-colors duration-200 text-sm">
+                    Work Request
+                  </a>
+                  <a href="#" className="text-gray-600 hover:text-primary transition-colors duration-200 text-sm">
+                    Feedback and Support
+                  </a>
+                  <a href="#" className="text-gray-600 hover:text-primary transition-colors duration-200 text-sm">
+                    Notice to Vacate
+                  </a>
+                </div>
               </div>
               <Button 
                 onClick={scheduleTour}
